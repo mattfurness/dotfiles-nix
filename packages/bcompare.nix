@@ -1,19 +1,20 @@
-{ lib
-, fetchurl
-, stdenv
-, unzip
+{
+  lib,
+  fetchurl,
+  stdenv,
+  unzip,
 }:
 
 let
   pname = "bcompare";
-  version = "5.1.6.31527";
+  version = "5.2.8.33052";
 
   throwSystem = throw "Unsupported system: ${stdenv.hostPlatform.system}";
 
   srcs = {
     x86_64-darwin = fetchurl {
       url = "https://www.scootersoftware.com/files/BCompareOSX-${version}.zip";
-      sha256 = "sha256-d/4ipwj4WeO1druwFKmJXxMcdvy9OMszlcZz7wHmk3Y=";
+      sha256 = "sha256-IxxnOneQfLL0gDJ9HdxoazJDPgBhsHfMx42cisiBPSg=";
     };
 
     aarch64-darwin = srcs.x86_64-darwin;
