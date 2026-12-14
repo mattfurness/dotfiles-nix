@@ -23,7 +23,12 @@ let
   src = srcs.${stdenv.hostPlatform.system} or throwSystem;
 
   darwin = stdenv.mkDerivation {
-    inherit pname version src meta;
+    inherit
+      pname
+      version
+      src
+      meta
+      ;
 
     buildInputs = [ unzip ];
 

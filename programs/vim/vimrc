@@ -47,7 +47,7 @@ let g:ale_fixers = {
 \ 'elm': ['format'],
 \ 'graphql': ['prettier'],
 \ 'haskell': ['brittany'],
-\ 'nix': ['nixpkgs-fmt'],
+\ 'nix': ['nixfmt'],
 \ 'python': ['black'],
 \ 'terraform': ['terraform'],
 \ 'typescript': ['prettier'],
