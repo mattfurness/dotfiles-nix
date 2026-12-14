@@ -5,10 +5,10 @@
         "homepage": "https://nix-community.github.io/home-manager/",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "d4fd24667c8cbef124bb70a20380cab75ec8474d",
-        "sha256": "0qqlidc85b1km0dp2f03wdx9k37fyisnjm6cn685ab66m723c2s6",
+        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
+        "sha256": "1hy779fmnzmih2n7splgg0458mf53vsir6zbilhl2lsj992qix67",
         "type": "tarball",
-        "url": "https://github.com/nix-community/home-manager/archive/d4fd24667c8cbef124bb70a20380cab75ec8474d.tar.gz",
+        "url": "https://github.com/nix-community/home-manager/archive/8427ce843886296bcba163ed3c6ed4368a676362.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "niv": {
@@ -17,10 +17,10 @@
         "homepage": "https://github.com/nmattia/niv",
         "owner": "nmattia",
         "repo": "niv",
-        "rev": "d9593c7b0b5793ccf66cee5583cbe1520fa122de",
-        "sha256": "1b3iri5v3x80bgdwgpy7bk3nqn09mijf9ic7yqpz9fwmqcbsvn9g",
+        "rev": "d649d8feefa77703637ba1b6b3fb829dcb2645a6",
+        "sha256": "0xsams6qyb1igi56dalig5xs9dcn57qlwbbvyqdb04dyhxwwjpiw",
         "type": "tarball",
-        "url": "https://github.com/nmattia/niv/archive/d9593c7b0b5793ccf66cee5583cbe1520fa122de.tar.gz",
+        "url": "https://github.com/nmattia/niv/archive/d649d8feefa77703637ba1b6b3fb829dcb2645a6.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "nixpkgs": {
@@ -29,10 +29,10 @@
         "homepage": "",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "8ec2a51e6d247c5e9ced533d45cfd406920b6f1f",
-        "sha256": "18dwz84mkv76q424p9mw0c5bv9dh98r2ll5p43js68m6ckwxrrpk",
+        "rev": "279129af5beaac4f9f667119caccc320a9a8818a",
+        "sha256": "18blaghf5nffysyc82cglya48vl60jy66q2hix344hqzf5fb34j0",
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/8ec2a51e6d247c5e9ced533d45cfd406920b6f1f.tar.gz",
+        "url": "https://github.com/NixOS/nixpkgs/archive/279129af5beaac4f9f667119caccc320a9a8818a.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     }
 }
